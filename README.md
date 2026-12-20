@@ -2,10 +2,16 @@
 
 ## Project overview
 
-This project contains undergraduate computational theory problems and supporting
-Python examples. The main learning material is provided in
-[`problems.ipynb`](problems.ipynb), a Jupyter notebook that combines written
-explanations with executable code.
+This project implements the SHA-256 cryptographic hash function in Python as part of the Computational Theory assessment.
+
+The main work is contained in [`problems.ipynb`](problems.ipynb), which develops the implementation incrementally across six problems. It covers data representation, bitwise operations, round constant generation, message padding and parsing, the compression function, and the complete SHA-256 algorithm.
+
+The notebook combines theoretical explanations, Python implementations and tests against Python's built-in `hashlib.sha256()` for verification.
+
+## Requirements
+
+- Python 3.13 or later
+- pip
 
 ## Installation and setup
 
